@@ -1,0 +1,12 @@
+__pycache__/
+log/
+comet_logs/
+.mypy_cache/
+.pytest_cache/
+data/
+make_shards/
+failed_video_logs/
+sandbox/
+pretrain_weights/
+*.sh
+*.mp4

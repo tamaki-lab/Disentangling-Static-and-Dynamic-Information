@@ -1,0 +1,9 @@
+{
+    "exclude": [
+        "data/**",
+        "comet_logs/**",
+        "logs/**",
+        ".pytest_cache",
+        ".git/",
+    ]
+}
